@@ -1,5 +1,6 @@
 ## Diagrama de casos de uso
 ![Primer diagrama de casos de uso.](https://raw.githubusercontent.com/TPI-GB/salud/main/salud-backend/docs/DiagramaCasosUso.png)
+## Descripción de casos de uso
 * Ingresar a Salud-GB: Cualquier usuario registrado por un administrador del sistema puede ingresar desde la pantalla de Log In, ingresando su e-mail y contraseña. Si alguno de estos dos es erróneo, se notifica al usuario al respecto.
 * Crear usuario: Desde la pantalla de home, un usuario con rol de Admin puede visualizar y seleccionar la opción "Crear usuario", la cual lo redirigirá al formulario para ingresar los datos correspondientes (nombres, apellidos, documento, e-mail, etc.).
 * Visualizar usuarios: Desde la pantalla de home, un usuario con rol de Admin puede visualizar y seleccionar la opción "Gestionar usuarios", la cual lo llevara a la página que despliega una lista con los usuarios registrados, cada usuario de esta la lista tiene sus datos y botones para acciones como "Dar de baja".
