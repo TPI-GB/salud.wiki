@@ -6,6 +6,8 @@ Salud-GB es un sistema de gestión de historias clínicas desarrollado con el ob
   * Colección de consultas/visitas.
   * Colección de estudios con archivos adjuntos.
 * Gestión de historias clínicas (crear, buscar, modificar).
+  * Gestión de consultas/visitas (agregar, modificar).
+  * Gestión de estudios (agregar, modificar).
 * Gestión de usuarios registrados (crear, modificar, dar de baja)
 * Cuentas de usuario con roles que definen sus privilegios:
   * Recepción: Puede buscar historias clínicas y ver algunos de sus datos, pero nunca puede verlas en su totalidad.
