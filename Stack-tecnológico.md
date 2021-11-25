@@ -1,1 +1,1 @@
-![Stack de tecnología.](https://raw.githubusercontent.com/TPI-GB/salud/main/salud-backend/docs/MERN.png)
+![Stack de tecnología.](https://raw.githubusercontent.com/TPI-GB/salud/main/salud-backend/docs/MERN-final.png)
