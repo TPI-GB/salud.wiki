@@ -1,5 +1,5 @@
 ## Diagrama de casos de uso
-![Primer diagrama de casos de uso.](https://raw.githubusercontent.com/TPI-GB/salud/main/salud-backend/docs/DiagramaCasosDeUso.png)
+![Primer diagrama de casos de uso.](https://raw.githubusercontent.com/TPI-GB/salud/main/salud-backend/docs/DiagramaDeCasosDeUso.png)
 ## Descripción de casos de uso
 * Ingresar a Salud-GB: Cualquier usuario registrado por un administrador del sistema puede ingresar desde la pantalla de Log In, ingresando su e-mail y contraseña. Si alguno de estos dos es erróneo, se notifica al usuario al respecto.
 * Crear usuario: Desde el menú de navegación de la aplicación un usuario con rol de "Admin" puede visualizar y seleccionar la opción "Usuarios", el cual lo redirigirá al módulo de Usuarios, donde encontrará un botón de "Crear usuario" que le presentara un formulario para ingresar los datos correspondientes (nombres, apellidos, documento, e-mail, etc.).
